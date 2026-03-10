@@ -1,0 +1,10 @@
+services:
+  game:
+    build: .
+    container_name: igneo-rpg-dev
+    ports:
+      - '5173:5173'
+    volumes:
+      - ./src/app:/app
+    environment:
+      - NODE_ENV=development
